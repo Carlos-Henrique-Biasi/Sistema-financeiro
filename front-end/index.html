@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Financeira Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-principal">
+        <header class="cabecalho">
+            <h1>Detector de Anomalias Financeiras</h1>
+            <div class="caixa-usuario-ativo">
+                <label for="input-usuario-ativo">ID do Usuário Ativo:</label>
+                <input type="number" id="input-usuario-ativo" value="1" min="1">
+                <button type="button" id="botao-carregar-usuario" class="botao-secundario">Carregar</button>
+            </div>
+        </header>
+
+        <section class="cartao">
+            <h2 class="titulo-secao">Cadastrar Novo Usuário (Senha Criptografada)</h2>
+            <form id="formulario-cadastro-usuario" class="formulario-grid">
+                <div class="grupo-campo">
+                    <label for="campo-nome-usuario">Nome</label>
+                    <input type="text" id="campo-nome-usuario" placeholder="Seu nome" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="campo-cpf-usuario">CPF (apenas números)</label>
+                    <input type="text" id="campo-cpf-usuario" maxlength="11" placeholder="12345678901" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="campo-senha-usuario">Senha</label>
+                    <input type="password" id="campo-senha-usuario" placeholder="Crie uma senha" required>
+                </div>
+
+                <button type="submit" class="botao-primario">Cadastrar Usuário</button>
+            </form>
+            <p id="mensagem-feedback-usuario" class="mensagem-feedback"></p>
+        </section>
+
+        <section class="cartao">
+            <h2 class="titulo-secao">Registrar Nova Transação</h2>
+            <form id="formulario-nova-transacao" class="formulario-grid">
+                <div class="grupo-campo">
+                    <label for="campo-descricao">Descrição</label>
+                    <input type="text" id="campo-descricao" placeholder="Ex: Almoço" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="campo-categoria">Categoria</label>
+                    <select id="campo-categoria">
+                        <option value="Alimentacao">Alimentação</option>
+                        <option value="Transporte">Transporte</option>
+                        <option value="Lazer">Lazer</option>
+                        <option value="Saude">Saúde</option>
+                    </select>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="campo-valor">Valor (R$)</label>
+                    <input type="number" id="campo-valor" step="0.01" placeholder="0.00" required>
+                </div>
+
+                <button type="submit" class="botao-primario">Registrar Gasto</button>
+            </form>
+            <p id="mensagem-feedback-transacao" class="mensagem-feedback"></p>
+        </section>
+
+        <section class="cartao">
+            <h2 class="titulo-secao">Histórico Analisado (Node.js + Python)</h2>
+            <div id="lista-historico-transacoes" class="lista-transacoes">
+                <p class="texto-suave">Carregando transações...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

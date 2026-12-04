@@ -1,0 +1,225 @@
+:root {
+    --cor-fundo: #0a0a0a;
+    --cor-cartao: #161616;
+    --cor-borda: #2a2a2a;
+    --cor-dourado: #bf953f;
+    --cor-dourado-hover: #d4af37;
+    --cor-texto: #f1f1f1;
+    --cor-texto-suave: #9a9a9a;
+    --cor-alerta-fundo: rgba(220, 38, 38, 0.15);
+    --cor-alerta-borda: #dc2626;
+    --cor-alerta-texto: #f87171;
+    --cor-sucesso-texto: #4ade80;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Consolas, 'Courier New', monospace;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.container-principal {
+    width: 100%;
+    max-width: 920px;
+    display: grid;
+    gap: 1.8rem;
+}
+
+.cabecalho {
+    border-bottom: 1px solid var(--cor-borda);
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.cabecalho h1 {
+    color: var(--cor-dourado);
+    font-size: 1.45rem;
+}
+
+.caixa-usuario-ativo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background-color: var(--cor-cartao);
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+}
+
+.caixa-usuario-ativo label {
+    font-size: 0.85rem;
+    color: var(--cor-texto-suave);
+}
+
+.caixa-usuario-ativo input {
+    width: 65px;
+    padding: 0.35rem;
+    text-align: center;
+}
+
+.cartao {
+    background-color: var(--cor-cartao);
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.titulo-secao {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+    color: var(--cor-dourado);
+}
+
+.formulario-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    align-items: end;
+}
+
+.grupo-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.grupo-campo label {
+    font-size: 0.85rem;
+    color: var(--cor-texto-suave);
+}
+
+input, select {
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    color: var(--cor-texto);
+    padding: 0.7rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: var(--cor-dourado);
+}
+
+.botao-primario {
+    background-color: var(--cor-dourado);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 0.75rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+.botao-primario:hover {
+    background-color: var(--cor-dourado-hover);
+}
+
+.botao-secundario {
+    background-color: transparent;
+    color: var(--cor-dourado);
+    border: 1px solid var(--cor-dourado);
+    padding: 0.35rem 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.botao-secundario:hover {
+    background-color: var(--cor-dourado);
+    color: #000;
+}
+
+.mensagem-feedback {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    min-height: 1.2rem;
+}
+
+.texto-sucesso {
+    color: var(--cor-sucesso-texto);
+}
+
+.texto-erro {
+    color: var(--cor-alerta-texto);
+}
+
+.texto-suave {
+    color: var(--cor-texto-suave);
+    font-size: 0.9rem;
+}
+
+.lista-transacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.item-transacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.item-transacao.cartao-anomalia {
+    background-color: var(--cor-alerta-fundo);
+    border-color: var(--cor-alerta-borda);
+}
+
+.coluna-esquerda, .coluna-direita {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.coluna-direita {
+    text-align: right;
+}
+
+.descricao-gasto {
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+
+.detalhes-gasto {
+    font-size: 0.8rem;
+    color: var(--cor-texto-suave);
+}
+
+.valor-gasto {
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+
+.selo-anomalia {
+    font-size: 0.75rem;
+    color: var(--cor-alerta-texto);
+    font-weight: bold;
+}
+
+.selo-normal {
+    font-size: 0.75rem;
+    color: var(--cor-sucesso-texto);
+}
